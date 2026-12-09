@@ -16,7 +16,7 @@
 ## Third-Party Dependencies & CDN Policy
 
 - Pin external CDN resources to an explicit version (never `@latest`) and add Subresource Integrity (`integrity` + `crossorigin`).
-- Keep the Content Security Policy in `_headers` and `.htaccess` in sync with the origins the site actually loads (currently: Google Fonts, jsDelivr, Google reCAPTCHA, Formspree).
+- Keep the Content Security Policy in `_headers` and `.htaccess` in sync with the origins the site actually loads (currently: Google Fonts, jsDelivr, Google reCAPTCHA, Formspree). GitHub Pages ignores those files, so the `<meta http-equiv="Content-Security-Policy">` tag in `index.html` and `es/index.html` is the policy actually enforced live: keep it identical in both pages and in sync with the headers (minus header-only directives such as `frame-ancestors`).
 
 ## Build & Development
 

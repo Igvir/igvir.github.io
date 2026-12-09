@@ -5,77 +5,23 @@
   <!-- Homepage - English -->
   <url>
     <loc>https://www.igvir.com/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.igvir.com/" />
   </url>
 
   <!-- Homepage - Spanish -->
   <url>
     <loc>https://www.igvir.com/es/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/" />
-  </url>
-
-  <!-- Books section anchors -->
-  <url>
-    <loc>https://www.igvir.com/#book-kiro</loc>
-    <lastmod>2026-05-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/#book-kiro" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/#book-kiro" />
-  </url>
-
-  <url>
-    <loc>https://www.igvir.com/es/#book-kiro</loc>
-    <lastmod>2026-05-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/#book-kiro" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/#book-kiro" />
-  </url>
-
-  <url>
-    <loc>https://www.igvir.com/#book-ai-tools</loc>
-    <lastmod>2026-05-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/#book-ai-tools" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/#book-ai-tools" />
-  </url>
-
-  <url>
-    <loc>https://www.igvir.com/es/#book-ai-tools</loc>
-    <lastmod>2026-05-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/#book-ai-tools" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/#book-ai-tools" />
-  </url>
-
-  <!-- Work section -->
-  <url>
-    <loc>https://www.igvir.com/#work</loc>
-    <lastmod>2026-05-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/#work" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/#work" />
-  </url>
-
-  <url>
-    <loc>https://www.igvir.com/es/#work</loc>
-    <lastmod>2026-05-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.igvir.com/#work" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.igvir.com/es/#work" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.igvir.com/" />
   </url>
 
 </urlset>
