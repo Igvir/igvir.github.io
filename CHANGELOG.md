@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 - Blog post "Spatial joins on a laptop: preparing a sport-app dataset for analysis with DuckDB" in the Writing section (EN and ES)
 - Blog posts "IBM Project Bob: An Enterprise AI Agent Bet" and "Notes on The DynamoDB Book" in the Writing section (EN and ES)
 - `rel="canonical"` link on `index.html` and `es/index.html`
+- Meta `Content-Security-Policy` tag in `index.html` and `es/index.html` (GitHub Pages ignores `_headers`/`.htaccess`; `frame-ancestors` stays header-only)
 ### Changed
 - Sitemap lists only the two canonical page URLs (removed `#fragment` entries), adds `x-default` alternates and updates `lastmod`
 - JSON-LD `url` uses the canonical trailing-slash form
