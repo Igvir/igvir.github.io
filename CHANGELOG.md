@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.1.0] - 2026-12-09
+### Added
+- Blog post "Spatial joins on a laptop: preparing a sport-app dataset for analysis with DuckDB" in the Writing section (EN and ES)
+- Blog posts "IBM Project Bob: An Enterprise AI Agent Bet" and "Notes on The DynamoDB Book" in the Writing section (EN and ES)
+- `rel="canonical"` link on `index.html` and `es/index.html`
+### Changed
+- Sitemap lists only the two canonical page URLs (removed `#fragment` entries), adds `x-default` alternates and updates `lastmod`
+- JSON-LD `url` uses the canonical trailing-slash form
+- `X-XSS-Protection` set to `0` (OWASP Secure Headers recommendation) and `frame-ancestors 'self'` added to the CSP in `_headers` and `.htaccess`
+### Removed
+- Stale "third blog post" TODO comments in the Writing section
 ## [2.1.0] - 2026-01-21
 
 ### Added - Technical Improvements
